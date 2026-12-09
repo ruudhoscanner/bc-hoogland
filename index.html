@@ -386,7 +386,7 @@ footer a{color:#fff}
 <!-- UITSLAGEN -->
 <section class="page" id="v-uitslagen" data-view="uitslagen" hidden>
   <div class="wrap">
-    <div class="sec-head"><span class="suit" style="color:var(--club)">♣</span><h2>Uitslagen</h2><span class="meta">stand na dinsdag 1 december 2026</span></div>
+    <div class="sec-head"><span class="suit" style="color:var(--club)">♣</span><h2>Uitslagen</h2><span class="meta">stand na dinsdag 8 december 2026</span></div>
     <div class="tabs" role="tablist" id="compTabs"></div>
     <div class="podium" id="podium"></div>
     <div class="panel standings">
@@ -807,7 +807,7 @@ footer a{color:#fff}
 
 <footer>
   <div class="wrap">
-    <div><b>B.C. Hoogland</b><br>Dorpshuis De Neng · Engweg 7 · Hoogland<br><span style="opacity:.75">Laatst bijgewerkt: 2 december 2026</span></div>
+    <div><b>B.C. Hoogland</b><br>Dorpshuis De Neng · Engweg 7 · Hoogland<br><span style="opacity:.75">Laatst bijgewerkt: 9 december 2026</span></div>
     <div>Aangesloten bij de <a href="https://www.bridge.nl" target="_blank" rel="noopener">Nederlandse Bridge Bond</a><br><a href="https://www.bridge.nl/privacy/" target="_blank" rel="noopener">Privacybeleid</a> · <a href="https://www.bridge.nl/cookiereglement/" target="_blank" rel="noopener">Cookiereglement</a></div>
   </div>
 </footer>
@@ -836,6 +836,8 @@ $("#menuBtn").addEventListener("click", () => {
 
 /* ---------- Berichten ---------- */
 const posts = [
+  {t:"Vragenuurtje voor spelende leden en cursisten", d:"06-12-2026", a:"Ruud van den Hoven", x:"Op maandagavond 4 januari 2027, van 19.00 tot 21.00 uur, organiseren we een vragenuurtje voor spelende leden en de huidige cursisten.<br><br>Onder begeleiding van Gé Boom en Joris Rademaker is er alle gelegenheid om vragen te stellen: over bied- of speeltechniek, over de regels, of gewoon over een hand die je nog bezighoudt van een eerdere speelavond.<br><br>Iedereen is van harte welkom om langs te komen in Dorpshuis De Neng, Engweg 7 in Hoogland — zowel ervaren spelende leden als cursisten. Opgave is niet nodig, loop gewoon binnen met je vragen!", u:"#berichten", c:"club"},
+  {t:"Speelplan: de oplossing, en durf jij deze grootslem?", d:"06-12-2026", a:"Ben Mokkink", serie:"speelplan", x:"<img src='berichten/speelplan-ben-29-11-2026.jpg' alt='Foto van de kaarten van Noord en Zuid bij de vraag van vorige week' style='max-width:100%;border-radius:10px;display:block;margin:4px 0 14px' loading='lazy'><b>Antwoord op de vraag van 'speelplan 1': Zuid is leider in 3 Sans, West komt uit met Klaver Boer. Hoe pak je het aan?</b><br><br>Wie begint met al het lekkers op te eten, haalt precies 10 slagen en daarna niets meer. In klaveren en schoppen valt niets te halen behalve de 3 topslagen. Maar als de ontbrekende harten of ruiten 3-3 verdeeld zijn bij de tegenpartij, dan wordt de 13e ruiten of harten een extra slag.<br><br>De speelwijze: geef in het begin meteen een ruiten- en een hartenslag af, haal dan alle slagen binnen en let goed op of de ruitens of de hartens rond zitten.<br><br><h4 style='margin:18px 0 4px'>Vraag 3</h4><img src='berichten/speelplan-ben-06-12-2026.jpg' alt='Foto van de kaarten van Noord en Zuid bij deze nieuwe vraag' style='max-width:100%;border-radius:10px;display:block;margin:4px 0 14px' loading='lazy'><b>Contract: 7 Sans voor Zuid; West komt uit met Ruiten 3.</b><br><br>Als je zegt: 'partner, dankjewel, doe maar een kleintje', dan ben je al down. Hoe kan dat?<br><br><i>Oplossing volgende week. Maar probeer het eerst zelf te zien!</i>", u:"#berichten", c:"spade"},
   {t:"Speelplan: haal jij die ene slag extra?", d:"29-11-2026", a:"Ben Mokkink", serie:"speelplan", x:"<img src='berichten/speelplan-ben-29-11-2026.jpg' alt='Foto van de kaarten van Noord en Zuid bij dit speelplan' style='max-width:100%;border-radius:10px;display:block;margin:4px 0 14px' loading='lazy'><b>Zuid is leider in 3 Sans. West komt uit met Klaver Boer. Hoe pak je het aan?</b><br><br>Je denkt: wat is dit voor een probleem? Ik tel de vaste slagen: in schoppen 3, in harten 2, in ruiten 2 en in klaveren 3; dat is samen 10 slagen. Mooi, mooi, mooi! Drie Sans met overslag voor het oprapen. Een dooie Sans wordt het ook wel genoemd.<br><br>In parenwedstrijden scoort ieder kwetsbaar team dan 630 punten. Wij spelen niets anders dan parenwedstrijden, afgezien van huiskamerbridge. Iedereen scoort 3 Sans +1, en haalt een gedeelde top. Je kan het daarom ook een gedeelde nul noemen.<br><br>In parenwedstrijden speel je in feite tegen de rest van de zaal. Je moet loeren naar een extra slag, dan scoor je net iets meer dan 630 punten. Dan ben je de hele zaal te slim af. Hoe haal je een slag meer?<br><br><i>In een volgend bericht komt een antwoord.</i>", u:"#berichten", c:"spade"},
   {t:"Hooglands Bridgekampioenschap: een topmiddag in Concordia", d:"30-11-2026", a:"Ruud van den Hoven", x:"Afgelopen zaterdag 28 november was het weer zover: het Hooglands Bridgekampioenschap, dit jaar gespeeld in Concordia. En het was opnieuw een zeer geslaagde middag! Concordia verzorgde alles weer uitstekend, en met een flinke ploeg vrijwilligers onder leiding van Henk Pool verliep de hele middag — van ontvangst tot prijsuitreiking — weer perfect. Dank aan iedereen die dit mogelijk maakte!<br><br>72 paren streden om de titel, verdeeld over 24 spellen. Dit is de top-10 op basis van het top-integraal:<br><br><div class='tbl'><table class='spotr'><thead><tr><th>Rang</th><th>Paar</th><th>MP</th><th>%</th></tr></thead><tbody><tr class='best'><td>1</td><td class='nm'>Renee Spierius &amp; Annette de Bats</td><td>1104,9</td><td style='text-align:right'>65,77%</td></tr><tr><td>2</td><td class='nm'>Herman de Ridder &amp; Simon de Ridder</td><td>1051,4</td><td style='text-align:right'>62,58%</td></tr><tr><td>3</td><td class='nm'>Lidy Sengers &amp; Martin Sengers</td><td>1031,2</td><td style='text-align:right'>61,38%</td></tr><tr><td>4</td><td class='nm'>Reinie de Jong &amp; Else Brinkman-Eimers</td><td>1012,9</td><td style='text-align:right'>60,29%</td></tr><tr><td>5</td><td class='nm'>Ina Kraijo &amp; Jaap van Tuyll</td><td>1010,9</td><td style='text-align:right'>60,17%</td></tr><tr><td>6</td><td class='nm'>Marijke van Opjinen &amp; Mathilde den Oude</td><td>1006,9</td><td style='text-align:right'>59,93%</td></tr><tr><td>7</td><td class='nm'>Ruud van den Hoven &amp; Annemarie van Empelen</td><td>1001,6</td><td style='text-align:right'>59,62%</td></tr><tr><td>8</td><td class='nm'>Willem Hilhorst &amp; Els Hilhorst</td><td>992,9</td><td style='text-align:right'>59,10%</td></tr><tr><td>9</td><td class='nm'>Henk van Middelaar &amp; Wil van Middelaar</td><td>979,9</td><td style='text-align:right'>58,33%</td></tr><tr><td>10</td><td class='nm'>Ben Schoonderbeek &amp; Timo Voskuilen</td><td>976,9</td><td style='text-align:right'>58,15%</td></tr></tbody></table></div><p style='font-size:.85rem;color:var(--muted);margin-top:6px'>De volledige uitslag van alle 72 paren staat in de <a href='uitslagen/hooglands-kampioenschap-2026-uitslag.pdf' target='_blank' rel='noopener'>pdf met de verzamelstaat</a>.</p><h4 style='margin:18px 0 4px'>Spel van de middag: spel 12</h4><span class='meta'>Gever: West · Kwetsbaar: Noord-zuid</span><div class='deal'><div class='seat north'><b>N</b><div><span class='su' style='color:var(--spade)'>♠</span>HT863</div><div><span class='su' style='color:var(--heart)'>♥</span>H54</div><div><span class='su' style='color:var(--diamond)'>♦</span>H</div><div><span class='su' style='color:var(--club)'>♣</span>9642</div></div><div class='seat west'><b>W</b><div><span class='su' style='color:var(--spade)'>♠</span>V2</div><div><span class='su' style='color:var(--heart)'>♥</span>7</div><div><span class='su' style='color:var(--diamond)'>♦</span>A6542</div><div><span class='su' style='color:var(--club)'>♣</span>AVT73</div></div><div class='seat east'><b>O</b><div><span class='su' style='color:var(--spade)'>♠</span>7</div><div><span class='su' style='color:var(--heart)'>♥</span>B9862</div><div><span class='su' style='color:var(--diamond)'>♦</span>VT83</div><div><span class='su' style='color:var(--club)'>♣</span>HB5</div></div><div class='seat south'><b>Z</b><div><span class='su' style='color:var(--spade)'>♠</span>AB954</div><div><span class='su' style='color:var(--heart)'>♥</span>AVT3</div><div><span class='su' style='color:var(--diamond)'>♦</span>B97</div><div><span class='su' style='color:var(--club)'>♣</span>8</div></div></div><p style='margin:10px 0 6px'><b>Bieding:</b> West 1♦ · Noord pas · Oost 1♥ · Zuid 1♠ · West 2♣ · Noord 2♠ · Oost 3♦ · Zuid 4♠ · West pas · Noord pas · Oost 5♦ · <b>Zuid doublet</b> · allen pas</p>Noord-zuid heeft hier een mooie tiental schoppens samen (vijf bij elk, met aas, boer en negen bij zuid) en bood vlot door naar de manche: 4♠. Maar oost-west liet het daar niet bij zitten: Oost greep de eigen negenkaart ruitenfit (aas en vele lange kaarten bij west, vrouw-tien-acht-drie bij oost) aan voor een sacrifice naar 5♦. Zuid rook het gevaar en sloeg het strafdoublet.<br><br>Terecht: de computeranalyse (de par-score) laat zien dat zelfs 6♦ gedoubleerd nog twee down gaat voor oost-west — hun 5♦ gedoubleerd zat er dus hoe dan ook niet in, en de redding kwam neer op een dure gok. Mooie illustratie van de 'Regel van 2 en 3' uit de Infotheek: oost-west was hier niet kwetsbaar en mag dan tot drie slagen boven het eigen aantal meebieden, maar met zo'n zware misfit in schoppen en harten was zelfs dat hier niet genoeg. En zuids doublet is precies de kern van de Infotheek-tip over het strafdoublet: je slaat het alleen als je vrij zeker weet dat ze down gaan — en dat wist zuid hier dankzij de eigen sterke hand heel goed.<p style='margin-top:10px'>Alle 24 spelverdelingen van de middag, met bieding en par-score, staan in de <a href='uitslagen/hooglands-kampioenschap-2026-spellen.pdf' target='_blank' rel='noopener'>volledige pdf met spelverdelingen</a>.</p>", u:"#berichten", c:"heart"},
   {t:"Opstelling niet meer op de website", d:"16-11-2026", a:"Ruud van den Hoven", x:"De pagina Opstelling is van de website gehaald. De definitieve opstelling wordt ter plekke op de speeldag zelf bekendgemaakt. Ook zijn er bij de Uitslagen-pagina toelichtingen bij 3 uitgelichte spellen toegevoegd: per spel de kaartverdeling, de uitslagen van de paren en een korte uitleg over het bod.", u:"#home", c:"club"},
@@ -864,7 +866,8 @@ const ag = [
   ["2026-09-29","Zomercompetitie","zomer","Jaarvergadering ('s middags)"],
   ["2026-10-06","Ladder 1","ladder"],["2026-10-13","Ladder 1","ladder"],["2026-10-20","Ladder 1","ladder"],["2026-10-27","Ladder 1","ladder"],["2026-11-03","Ladder 1","ladder"],
   ["2026-11-10","Ladder 2","ladder"],["2026-11-17","Ladder 2","ladder"],["2026-11-24","Ladder 2","ladder"],
-  ["2026-11-28","Hooglands Bridgekampioenschap","event","Zaterdag, in Concordia. Ook voor niet-leden"]
+  ["2026-11-28","Hooglands Bridgekampioenschap","event","Zaterdag, in Concordia. Ook voor niet-leden"],
+  ["2027-01-04","Vragenuurtje","event","Maandagavond 19.00–21.00 uur, voor spelende leden en cursisten, o.l.v. Gé Boom & Joris Rademaker"]
 ].map(r => ({date:new Date(r[0]+"T00:00:00"), act:r[1], type:r[2], note:r[3]||""}));
 const labels = {zomer:"Zomer", ladder:"Competitie", event:"Evenement"};
 const fmt = d => d.toLocaleDateString("nl-NL",{weekday:"short",day:"numeric",month:"short"});
@@ -894,65 +897,65 @@ if(next){
 /* ---------- Standen ---------- */
 // Rijen: paar | gemiddelde | zittingen van nieuw naar oud (zoals op de NBB-site)
 const COMP = {
- avond:{name:"Dinsdagavondcompetitie '26-'27", s:"♠", sub:"Ronde 2 · 4 van 5 zittingen gespeeld (vanaf 10 november)", dates:["10/11","17/11","24/11","1/12"], lines:{"A-lijn":`
-Henk Rigter & Herman Schrijver|59,70|56,25 64,58 56,67 61,31
-Petra Huigsloot & Joris Rademaker|58,41|56,94 62,76 54,11 59,82
-Else Brinkman & Reinie de Jong|55,44|56,25 54,69 54,27 56,55
-Johan Jansen & Gerdien van Sandijk|54,30|56,48 49,48 47,86 63,39
-Evert van de Beek & Ge Boom|53,97|58,10 44,79c 50,49 62,50
-Jan Louwes & Anton van den Hout|53,82|62,73 53,39 40,52 58,63
-Annemarie van Empelen & Henk van Middelaar|53,75|58,80 50,52 52,71 52,98i
-Frans Tibbe & Simon van Valkenhoef|52,94|43,29 49,74 63,39 55,36
-Henk van Valkenhoef & Martin van Westerlaak|51,78|59,03 47,66 57,86 42,56c
-Henk van de Grootevheen & Willem van der Ben|51,06|51,85 58,59 52,11 41,67
-Gerda Pool & Henk Pool|50,89|46,53 51,56 54,58 50,89a
-Joop van Wijk & Koos Vijverberg|48,05|52,55 51,56 42,86 45,24c
-Jan Bart Jutte & Co Hilhorst|47,86|39,58 54,43 49,58 47,86a
-Alex Druyff & Denise Druyff|46,63|50,69 46,63a 46,63a 42,56
-Timo Voskuilen & Ben Schoonderbeek|46,61|50,93 40,36 52,58 42,56c
-Ad Immink & Marijke Schutijser|44,65|35,88 48,70 50,82m 43,45
-Hetty Kramer & Marjon ten Hoor|43,95|38,43i 44,79c 50,31i 42,26
-Bram Hurkmans & Renee Scholtemeijer|40,41|33,80 48,44 40,41a 38,99
-Albert Rigter & Thea van Beers|40,05|51,39 30,47 33,10 45,24c
-John Dols & Marianne Saelmans|36,79|40,51 38,28 35,60m 32,74
-Patrica Heersink & Jan Dijkhuis|0,00|0,00a 0,00a 0,00a 0,00a`}},
- middag:{name:"BC Hoogland middag 2026/2027", s:"♥", sub:"Ronde 2 · 4 van 5 zittingen gespeeld (vanaf 10 november)", dates:["10/11","17/11","24/11","1/12"], lines:{"A-lijn":`
-Ina Kraijo & Jaap van Tuyll|55,56|49,31 65,28 62,85 44,79
-Frans Daemen & Frits Peters|54,77|59,72 50,00 50,35 59,03
-Marijke Koelman & Ben Mokkink|54,43|61,11 55,56 53,13c 47,92c
-Jeroen Pels & Carla Pels|51,65|52,43 42,36 54,86 56,94
-Trudy Dieke & Els Strijbos|50,61|49,31 56,94 47,57 48,61
-Paul de Kleuver & Ruud van den Hoven|50,26|48,96 52,08c 52,08i 47,92c
-Willie van Middelaar & Henk van Middelaar|50,09|53,47 46,88 44,10 55,90
-Mary Lans & Marjo Scheijmans|49,91|60,07 37,15 46,88 55,56
-Annemarie Overmars & Harry Overmars|49,74|49,31 56,60 55,90 37,15
-Annelies Beentjes & Peter Beentjes|49,65|49,31 43,75 44,44 61,11
-Gerry Ising & Wil de Ridder|48,83|40,63c 47,92 55,21 51,56a
-Willemien Meershoek & Gerda Eerdmans|48,00|53,13 54,51 42,71 41,67
-Dineke Bolding & Maria Leemreize|46,01|38,54 51,39 53,47 40,63
-Carlie Vriesekoop & Valerie Welch|43,84|34,72c 39,58 53,13c 47,92
-Rene van Baal & Elly Moolenaar|42,27|34,72c 52,08c 36,46 45,83
-Gerrit Groenendaal & Karel Rietzschel|39,24|0,00a 47,50a 52,50a 56,94`,
+ avond:{name:"Dinsdagavondcompetitie '26-'27", s:"♠", sub:"Ronde 2 · 5 van 5 zittingen gespeeld (vanaf 10 november) · ronde afgerond", dates:["10/11","17/11","24/11","1/12","8/12"], lines:{"A-lijn":`
+Petra Huigsloot & Joris Rademaker|57,23|52,50a 56,94 62,76 54,11 59,82
+Else Brinkman & Reinie de Jong|55,66|56,55 56,25 54,69 54,27 56,55
+Henk Rigter & Herman Schrijver|55,56|38,99c 56,25 64,58 56,67 61,31
+Frans Tibbe & Simon van Valkenhoef|54,91|62,80 43,29 49,74 63,39 55,36
+Evert van de Beek & Ge Boom|54,84|58,33 58,10 44,79c 50,49 62,50
+Johan Jansen & Gerdien van Sandijk|53,02|47,89 56,48 49,48 47,86 63,39
+Annemarie van Empelen & Henk van Middelaar|52,29|46,43 58,80 50,52 52,71 52,98i
+Jan Louwes & Anton van den Hout|52,28|46,13 62,73 53,39 40,52 58,63
+Henk van Valkenhoef & Martin van Westerlaak|52,14|53,57 59,03 47,66 57,86 42,56c
+Joop van Wijk & Koos Vijverberg|49,86|57,11 52,55 51,56 42,86 45,24c
+Gerda Pool & Henk Pool|49,18|44,05 46,53 51,56 54,58 50,89a
+Jan Bart Jutte & Co Hilhorst|48,99|52,38 39,58 54,43 49,58 47,86a
+Timo Voskuilen & Ben Schoonderbeek|48,71|57,14 50,93 40,36 52,58 42,56c
+Henk van de Grootevheen & Willem van der Ben|48,64|38,99c 51,85 58,59 52,11 41,67
+Alex Druyff & Denise Druyff|46,37|45,86 50,69 46,63a 46,63a 42,56
+Ad Immink & Marijke Schutijser|46,09|51,82c 35,88 48,70 50,82m 43,45
+Albert Rigter & Thea van Beers|42,40|51,82c 51,39 30,47 33,10 45,24c
+Bram Hurkmans & Renee Scholtemeijer|42,38|50,62cm 33,80 48,44 40,41a 38,99
+Hetty Kramer & Marjon ten Hoor|41,16|29,50im 38,43i 44,79c 50,31i 42,26
+John Dols & Marianne Saelmans|39,49|50,62cm 40,51 38,28 35,60m 32,74
+Patrica Heersink & Jan Dijkhuis|0,00|0,00a 0,00a 0,00a 0,00a 0,00a`}},
+ middag:{name:"BC Hoogland middag 2026/2027", s:"♥", sub:"Ronde 2 · 5 van 5 zittingen gespeeld (vanaf 10 november) · ronde afgerond", dates:["10/11","17/11","24/11","1/12","8/12"], lines:{"A-lijn":`
+Frans Daemen & Frits Peters|55,07|56,25c 59,72 50,00 50,35 59,03
+Marijke Koelman & Ben Mokkink|54,24|53,47c 61,11 55,56 53,13c 47,92c
+Ina Kraijo & Jaap van Tuyll|54,03|47,92 49,31 65,28 62,85 44,79
+Trudy Dieke & Els Strijbos|52,71|61,11 49,31 56,94 47,57 48,61
+Jeroen Pels & Carla Pels|52,08|53,82 52,43 42,36 54,86 56,94
+Paul de Kleuver & Ruud van den Hoven|51,74|57,64 48,96 52,08c 52,08i 47,92c
+Mary Lans & Marjo Scheijmans|50,63|53,47c 60,07 37,15 46,88 55,56
+Willie van Middelaar & Henk van Middelaar|50,07|50,00 53,47 46,88 44,10 55,90
+Annelies Beentjes & Peter Beentjes|48,68|44,79 49,31 43,75 44,44 61,11
+Annemarie Overmars & Harry Overmars|48,61|44,10 49,31 56,60 55,90 37,15
+Gerry Ising & Wil de Ridder|48,56|47,50a 40,63c 47,92 55,21 51,56a
+Dineke Bolding & Maria Leemreize|47,43|53,13 38,54 51,39 53,47 40,63
+Willemien Meershoek & Gerda Eerdmans|45,83|37,15 53,13 54,51 42,71 41,67
+Carlie Vriesekoop & Valerie Welch|45,42|51,74 34,72c 39,58 53,13c 47,92
+Gerrit Groenendaal & Karel Rietzschel|42,64|56,25c 0,00a 47,50a 52,50a 56,94
+Rene van Baal & Elly Moolenaar|41,46|38,19 34,72c 52,08c 36,46 45,83`,
  "B-lijn":`
-Marian de Munck & Ria van der Stroom|59,37|70,14 57,32 47,29 62,73
-Willie Jansen & Bep Berger|58,42|47,22 70,21 59,62c 56,61
-Romy Abeen & Liesbeth Nievelstein|56,83|42,71 67,86 63,13 53,62
-Ine Tuerlings & Jeanne Lammers|55,55|47,50a 57,66 52,50a 64,56
-Hermien Engberink & Mia van den Hoven|54,41|68,06 40,23 57,40 51,95
-Trudy Smink & Johan Smink|53,17|52,43 59,48 59,62c 41,17
-Hetty Kramer & Ans Vis|52,36|59,03c 39,38cm 52,01c 58,46
-Ria Biegstraaten & Han Biegstraaten|50,94|43,40 57,97 53,06 49,35
-Uco Sonnenberg & Jeanette Sonnenberg|50,21|53,82 47,39m 48,91m 50,54m
-Anneloes Fokkema & Klaas Fokkema|50,16|50,16a 58,31 36,79m 53,15
-Dinie Kowalski & Thea Bodewes|48,37|43,13ch 43,13 52,01c 55,23
-Jan Willem Brouwer & Gerrie Brouwer|47,87|47,87a 36,09 55,21m 53,54
-Corry Timmer & Jos Timmer|47,22|46,18 52,50 50,50m 40,23
-Anja Bult & Hanny Wisman|45,41|51,74 47,26m 42,50m 39,74c
-Hannie Mintjes & Gert Jan Nieland|45,40|52,08 40,13 50,50m 39,74c
-Willem Lunter & Nel Lunter|43,85|39,93 52,55m 41,67m 41,03m
-Tetty Corzilius & Partner 1|42,78|59,03c 39,38cm 30,80c 41,77i
-Loes van Hooft & Gerard van Hooft|40,41|26,39 38,41 56,42 0,00a
-Simon van de Grootevheen & Marjon Kooiman|37,47|46,88 33,57 30,80c 38,65`}},
+Marian de Munck & Ria van der Stroom|59,37|59,37h 70,14 57,32 47,29 62,73
+Willie Jansen & Bep Berger|58,32|57,95 47,22 70,21 59,62c 56,61
+Ine Tuerlings & Jeanne Lammers|55,57|55,63 47,50a 57,66 52,50a 64,56
+Ria Biegstraaten & Han Biegstraaten|54,07|66,58 43,40 57,97 53,06 49,35
+Trudy Smink & Johan Smink|53,02|52,41 52,43 59,48 59,62c 41,17
+Romy Abeen & Liesbeth Nievelstein|52,56|35,51c 42,71 67,86 63,13 53,62
+Hermien Engberink & Mia van den Hoven|52,02|42,47 68,06 40,23 57,40 51,95
+Uco Sonnenberg & Jeanette Sonnenberg|51,42|56,13 53,82 47,39m 48,91m 50,54m
+Dinie Kowalski & Thea Bodewes|50,92|61,10 43,13ch 43,13 52,01c 55,23
+Corry Timmer & Jos Timmer|49,10|56,34 46,18 52,50 50,50m 40,23
+Anneloes Fokkema & Klaas Fokkema|49,03|45,83 50,16a 58,31 36,79m 53,15
+Hetty Kramer & Ans Vis|48,96|35,51c 59,03c 39,38cm 52,01c 58,46
+Jan Willem Brouwer & Gerrie Brouwer|46,13|40,99m 47,87a 36,09 55,21m 53,54
+Hannie Mintjes & Gert Jan Nieland|45,57|46,22 52,08 40,13 50,50m 39,74c
+Willem Lunter & Nel Lunter|45,53|51,79 39,93 52,55m 41,67m 41,03m
+Anja Bult & Hanny Wisman|45,17|44,26 51,74 47,26m 42,50m 39,74c
+Loes van Hooft & Gerard van Hooft|40,78|41,93m 26,39 38,41 56,42 0,00a
+Simon van de Grootevheen & Marjon Kooiman|38,81|44,17 46,88 33,57 30,80c 38,65
+Tetty Corzilius & Partner 1|34,15|0,00a 59,03c 39,38cm 30,80c 41,77i`}},
  zomer:{name:"Zomercompetitie 2026", s:"♦", sub:"Afgerond · 5 zittingen in september", dates:["1/9","8/9","15/9","22/9","29/9"], lines:{"A-lijn":`
 Else Brinkman & Reinie de Jong|59,68|61,01 56,51 56,55c 64,26c 60,09m
 Joop van Wijk & Koos Vijverberg|55,57|62,20 59,90 49,11 56,58 50,06
@@ -975,7 +978,7 @@ John Dols & Marianne Saelmans|39,10|36,61 38,54c 39,25a 35,93m 45,06
 Albert Rigter & Thea van Beers|38,98|36,61 28,13 42,86 51,16c 36,02m
 Patrica Heersink & Jan Dijkhuis|37,39|0,00a 46,94a 46,94a 46,93m 46,96m
 Petra Huigsloot & Joris Rademaker|0,00|0,00a 0,00a 0,00a 0,00a 0,00a`}},
- mp:{name:"Meesterpuntenladder 2026/2027", s:"♣", sub:"Individueel · meesterpunten dit seizoen", mp:true, lines:{"Spelers":`Henk van Middelaar|153;Else Brinkman|126;Ina Kraijo|109;Reinie de Jong|107;Jaap van Tuyll|101;Ruud van den Hoven|92;Henk Rigter|91;Johan Jansen|91;Gerdien van Sandijk|91;Herman Schrijver|90;Harry Overmars|90;Frans Tibbe|89;Annemarie van Empelen|84;Willie van Middelaar|83;Anton van den Hout|82;Henk van de Grootevheen|82;Jan Louwes|79;Ans Vis|76;Joop van Wijk|75;Evert van de Beek|73;Joris Rademaker|73;Petra Huigsloot|73;Liesbeth Nievelstein|73;Romy Abeen|72;Annemarie Overmars|72;Ben Mokkink|71;Ge Boom|71;Gerrit Groenendaal|71;Trudy Dieke|68;Hetty Kramer|67;Simon van Valkenhoef|67;Gerda Eerdmans|66;Willemien Meershoek|66;Henk van Valkenhoef|65;Karel Rietzschel|65;Frits Peters|63;Martin van Westerlaak|63;Frans Daemen|63;Koos Vijverberg|63;Marijke Koelman|62;Ria Biegstraaten|61;Han Biegstraaten|61;Henk Pool|59;Gerda Pool|59;Bep Berger|58;Alex Druyff|57;Trudy Smink|56;Peter Beentjes|55;Annelies Beentjes|55;Carla Pels|54;Jeroen Pels|54;Dineke Bolding|54;Maria Leemreize|54;Marjo Scheijmans|53;Denise Druyff|53;Dinie Kowalski|49;Johan Smink|47;Els Strijbos|46;Jan Willem Brouwer|45;Gerrie Brouwer|45;Gerry Ising|45;Paul de Kleuver|44;Mia van den Hoven|44;Mary Lans|44;Marijke Schutijser|41;Jeanette Sonnenberg|41;Willie Jansen|41;Uco Sonnenberg|41;Ad Immink|41;Marian de Munck|39;Ben Schoonderbeek|39;Co Hilhorst|39;Timo Voskuilen|38;Ine Tuerlings|37;Jeanne Lammers|37;Carlie Vriesekoop|35;Wil de Ridder|34;Thea Bodewes|34;Ria van der Stroom|32;Elly Moolenaar|31;Hermien Engberink|30;Anneloes Fokkema|29;Willem van der Ben|29;Klaas Fokkema|29;Hanny Wisman|29;Jan Bart Jutte|27;Corry Timmer|25;Rene van Baal|25;Valerie Welch|25;Jos Timmer|25;Tetty Corzilius|24;Willem Lunter|22;Nel Lunter|22;Anja Bult|22;Hannie Mintjes|15;Gert Jan Nieland|15;John Dols|10;Marianne Saelmans|10;Albert Rigter|9;Loes van Hooft|7;Gerard van Hooft|7;Marjon ten Hoor|6;Simon van de Grootevheen|6;Marjon Kooiman|6;Renee Scholtemeijer|4;Bram Hurkmans|4;Thea van Beers|4;Jan Dijkhuis|2;Patrica Heersink|2`}}
+ mp:{name:"Meesterpuntenladder 2026/2027", s:"♣", sub:"Individueel · meesterpunten dit seizoen", mp:true, lines:{"Spelers":`Henk van Middelaar|155;Else Brinkman|133;Reinie de Jong|114;Ina Kraijo|109;Ruud van den Hoven|102;Frans Tibbe|101;Jaap van Tuyll|101;Johan Jansen|93;Gerdien van Sandijk|93;Henk Rigter|91;Herman Schrijver|90;Harry Overmars|90;Annemarie van Empelen|85;Willie van Middelaar|84;Joop van Wijk|84;Evert van de Beek|84;Henk van de Grootevheen|82;Ge Boom|82;Anton van den Hout|82;Trudy Dieke|80;Jan Louwes|79;Simon van Valkenhoef|79;Ben Mokkink|77;Ans Vis|76;Karel Rietzschel|74;Liesbeth Nievelstein|73;Petra Huigsloot|73;Joris Rademaker|73;Romy Abeen|72;Annemarie Overmars|72;Koos Vijverberg|72;Frans Daemen|72;Henk van Valkenhoef|71;Han Biegstraaten|71;Ria Biegstraaten|71;Gerrit Groenendaal|71;Martin van Westerlaak|69;Hetty Kramer|67;Gerda Eerdmans|66;Bep Berger|66;Willemien Meershoek|66;Frits Peters|63;Marijke Koelman|62;Jeroen Pels|62;Carla Pels|62;Trudy Smink|60;Henk Pool|59;Gerda Pool|59;Marjo Scheijmans|59;Dineke Bolding|59;Maria Leemreize|59;Dinie Kowalski|58;Els Strijbos|58;Alex Druyff|57;Peter Beentjes|55;Annelies Beentjes|55;Paul de Kleuver|54;Denise Druyff|53;Johan Smink|51;Willie Jansen|49;Ben Schoonderbeek|49;Timo Voskuilen|48;Uco Sonnenberg|47;Jeanette Sonnenberg|47;Jan Willem Brouwer|45;Ad Immink|45;Gerry Ising|45;Gerrie Brouwer|45;Co Hilhorst|44;Mia van den Hoven|44;Mary Lans|44;Thea Bodewes|43;Ine Tuerlings|42;Marian de Munck|42;Jeanne Lammers|42;Marijke Schutijser|41;Carlie Vriesekoop|39;Ria van der Stroom|35;Wil de Ridder|34;Jan Bart Jutte|32;Jos Timmer|32;Corry Timmer|32;Klaas Fokkema|31;Anneloes Fokkema|31;Elly Moolenaar|31;Hanny Wisman|30;Hermien Engberink|30;Valerie Welch|29;Willem van der Ben|29;Nel Lunter|25;Willem Lunter|25;Rene van Baal|25;Tetty Corzilius|24;Anja Bult|23;Hannie Mintjes|18;Gert Jan Nieland|18;John Dols|13;Albert Rigter|13;Marianne Saelmans|10;Gerard van Hooft|7;Bram Hurkmans|7;Loes van Hooft|7;Marjon Kooiman|6;Marjon ten Hoor|6;Simon van de Grootevheen|6;Renee Scholtemeijer|4;Thea van Beers|4;Jan Dijkhuis|2;Patrica Heersink|2`}}
 };
 const FLAGS = {a:"afwezig",c:"combipaar",h:"gespeeld in hogere lijn",l:"gespeeld in lagere lijn",i:"met invallers",m:"meer of minder spellen",r:"arbitrale wijziging",n:"telt niet mee",v:"vervallen",b:"handmatig aangepast"};
 const num = s => parseFloat(s.replace(",","."));
@@ -1024,53 +1027,47 @@ renderSt();
 /* ---------- Uitgelichte spellen ---------- */
 const SPOT_SUITS = [["♠","var(--spade)"],["♥","var(--heart)"],["♦","var(--diamond)"],["♣","var(--club)"]];
 const SPOTLIGHT = {
-  sub: "Dinsdagavond, ronde 2 · zitting 4 (1 december)",
+  sub: "Dinsdagavond, ronde 2 · zitting 5 (8 december)",
   deals: [
-    {nr:4, dealer:"West", vul:"Allen",
-     hands:{N:["AB76","93","A853","A52"], W:["52","AH10742","H76","H8"], E:["H1043","VB65","4","B764"], S:["V98","8","VB1092","V1093"]},
+    {nr:1, dealer:"Noord", vul:"Geen",
+     hands:{N:["AHB104","1063","93","A75"], W:["763","HVB82","72","B93"], E:["V98","975","105","H10864"], S:["52","A4","AHVB864","V2"]},
      results:[
-       {score: "+100", contract: "4♥ −1", door: "West", nz: "Alex Druyff & Denise Druyff", ow: "Ad Immink & Marijke Schutijser", pct: 100},
-       {score: "−110", contract: "2♥ C", door: "West", nz: "Timo Voskuilen & Ben Schoonderbeek", ow: "Else Brinkman & Reinie de Jong", pct: 88.89},
-       {score: "−140", contract: "3♥ C", door: "West", nz: "Henk Rigter & Herman Schrijver", ow: "John Dols & Marianne Saelmans", pct: 77.78},
-       {score: "−170", contract: "3♥ +1", door: "West", nz: "Gerda Pool & Henk Pool", ow: "Annemarie van Empelen & Henk van Middelaar", pct: 61.11},
-       {score: "", contract: "2♥ +2", door: "West", nz: "Johan Jansen & Gerdien van Sandijk", ow: "Joop van Wijk & Koos Vijverberg", pct: 61.11},
-       {score: "−200", contract: "2♥ +3", door: "West", nz: "Jan Louwes & Anton van den Hout", ow: "Petra Huigsloot & Joris Rademaker", pct: 44.44},
-       {score: "−230", contract: "2♥ +4", door: "West", nz: "Albert Rigter & Thea van Beers", ow: "Jan Bart Jutte & Co Hilhorst", pct: 33.33},
-       {score: "−620", contract: "4♥ C", door: "West", nz: "Henk van de Grootevheen & Willem van der Ben", ow: "Bram Hurkmans & Renee Scholtemeijer", pct: 11.11},
-       {score: "", contract: "4♥ C", door: "West", nz: "Frans Tibbe & Simon van Valkenhoef", ow: "Henk van Valkenhoef & Martin van Westerlaak", pct: 11.11},
-       {score: "", contract: "4♥ C", door: "West", nz: "Evert van de Beek & Ge Boom", ow: "Harry Overmars & Marjon ten Hoor", pct: 11.11}
+       {score: "+1020", contract: "6SA +1", door: "Zuid", nz: "Jan Louwes & Anton van den Hout", ow: "Henk van Valkenhoef & Martin van Westerlaak", pct: 100},
+       {score: "+940", contract: "6♦ +1", door: "Zuid", nz: "Alex Druyff & Denise Druyff", ow: "Timo Voskuilen & Ben Schoonderbeek", pct: 78.57},
+       {score: "", contract: "6♦ +1", door: "Zuid", nz: "Else Brinkman & Reinie de Jong", ow: "Renee Meering & Marjon ten Hoor", pct: 78.57},
+       {score: "+460", contract: "3SA +2", door: "Noord", nz: "Joop van Wijk & Koos Vijverberg", ow: "Johan Jansen & Gerdien van Sandijk", pct: 57.14},
+       {score: "+190", contract: "4♦ +3", door: "Zuid", nz: "Annemarie van Empelen & Henk van Middelaar", ow: "Ad Immink & Albert Rigter", pct: 42.86},
+       {score: "+150", contract: "3♦ +2", door: "Zuid", nz: "Jan Bart Jutte & Co Hilhorst", ow: "Evert van de Beek & Ge Boom", pct: 28.57},
+       {score: "−50", contract: "7SA −1", door: "Noord", nz: "Frans Tibbe & Simon van Valkenhoef", ow: "Bram Hurkmans & John Dols", pct: 7.14},
+       {score: "", contract: "4♠ −1", door: "Noord", nz: "Henk van de Grootevheen & Henk Rigter", ow: "Gerda Pool & Henk Pool", pct: 7.14}
      ],
-     uitleg:"West heeft hier een prachtige zeskaart harten met aas en heer (AH10742) en oost geeft met vrouw-boer-zes-vijf meteen vier kaarten steun: samen tien harten met aas, heer, vrouw en boer, een fit die niet veel beter kan. Toch bereikte maar vier van de tien paren de manche: drie maakten 4♥ precies (−620 voor noord-zuid) en Alex Druyff & Denise Druyff zetten 'm zelf één down vanuit de noord-zuidstoel (+100, de beste score van het spel). De overige zes paren bleven steken op het 2- of 3-niveau in dezelfde kleur en lieten daarmee flink wat matchpunten liggen. Mooie les: met een lange, hoge troefkleur en vierkaart steun hoef je niet bang te zijn voor de manche, ook al is het samen maar 20 punten — lengte en hoge kaarten in troef wegen vaak zwaarder dan het kale puntental. Precies de gedachte achter 'Van puntenkul naar slagkracht' uit de Infotheek: tel niet alleen punten, maar ook lengte en pasvorm."},
-    {nr:7, dealer:"Zuid", vul:"Allen",
-     hands:{N:["H954","HB5","H1072","43"], W:["B1072","V93","B53","A106"], E:["V863","2","V8","HV9852"], S:["A","A108764","A964","B7"]},
+     uitleg:"Zuid heeft hier een fantastische hand: zestien punten met een prachtige zevenkaart ruiten (aas, heer, vrouw, boer, acht, zes, vier) die door de gelijke verdeling bij oost-west volledig schoon loopt, plus de aas harten. Dat is goed voor alle dertien slagen als noord een klein beetje bijdraagt — en dat gebeurde ook: twee paren bereikten met 6♦+1 en één paar zelfs met 6 Sans+1 inderdaad het volledige dertien-slagen-resultaat. Maar het paar dat als enige durfde door te bieden naar het groot slem (7 Sans) ging zelf één down en noteerde daarmee een van de slechtste scores van het spel (−50) — hetzelfde lot trof het paar dat de verkeerde kleur koos (4♠, met noords sterke schoppenbezit maar zonder steun bij zuid, ook −50). Mooie les: ook al blijkt achteraf dat er dertien slagen in zaten, een groot slem bieden is een gok op volledige zekerheid. De Infotheek-tip 'Verliezers tellen (LTC)' leert om voor een groot slem ALLE verliezers in alle vier de kleuren te kunnen wegstrepen, niet alleen de punten te tellen — hier bleek dat aan de tafel net niet waterdicht. Beter één niveau lager bieden en de eventuele overslag laten komen, zoals de topscorende paren deden, dan gokken op de allerlaatste slag."},
+    {nr:3, dealer:"Zuid", vul:"Oost-West",
+     hands:{N:["HB8","8532","985","V93"], W:["1097","H","V4","AH108542"], E:["52","AB107","A107632","6"], S:["AV643","V964","HB","B7"]},
      results:[
-       {score: "+650", contract: "4♥ +1", door: "Zuid", nz: "Henk van Valkenhoef & Martin van Westerlaak", ow: "Alex Druyff & Denise Druyff", pct: 100},
-       {score: "+620", contract: "4♥ C", door: "Zuid", nz: "Henk Rigter & Herman Schrijver", ow: "Petra Huigsloot & Joris Rademaker", pct: 83.33},
-       {score: "", contract: "4♥ C", door: "Zuid", nz: "Evert van de Beek & Ge Boom", ow: "Joop van Wijk & Koos Vijverberg", pct: 83.33},
-       {score: "+170", contract: "2♥ +2", door: "Zuid", nz: "Gerda Pool & Henk Pool", ow: "Frans Tibbe & Simon van Valkenhoef", pct: 66.67},
-       {score: "+140", contract: "2♥ +1", door: "Zuid", nz: "Ad Immink & Marijke Schutijser", ow: "Else Brinkman & Reinie de Jong", pct: 44.44},
-       {score: "", contract: "3♥ C", door: "Zuid", nz: "John Dols & Marianne Saelmans", ow: "Annemarie van Empelen & Henk van Middelaar", pct: 44.44},
-       {score: "", contract: "3♥ C", door: "Zuid", nz: "Albert Rigter & Thea van Beers", ow: "Bram Hurkmans & Renee Scholtemeijer", pct: 44.44},
-       {score: "−100", contract: "4♥ −1", door: "Zuid", nz: "Harry Overmars & Marjon ten Hoor", ow: "Jan Louwes & Anton van den Hout", pct: 16.67},
-       {score: "", contract: "4♥ −1", door: "Zuid", nz: "Henk van de Grootevheen & Willem van der Ben", ow: "Timo Voskuilen & Ben Schoonderbeek", pct: 16.67},
-       {score: "−660", contract: "3SA +2", door: "Oost", nz: "Jan Bart Jutte & Co Hilhorst", ow: "Johan Jansen & Gerdien van Sandijk", pct: 0}
+       {score: "+140", contract: "3♠ C", door: "Zuid", nz: "Else Brinkman & Reinie de Jong", ow: "Renee Meering & Marjon ten Hoor", pct: 100},
+       {score: "−50", contract: "3♠ −1", door: "Zuid", nz: "Frans Tibbe & Simon van Valkenhoef", ow: "Bram Hurkmans & John Dols", pct: 85.71},
+       {score: "−100", contract: "3♠ −2", door: "Zuid", nz: "Annemarie van Empelen & Henk van Middelaar", ow: "Ad Immink & Albert Rigter", pct: 64.29},
+       {score: "", contract: "3♠ −2", door: "Zuid", nz: "Henk van de Grootevheen & Henk Rigter", ow: "Gerda Pool & Henk Pool", pct: 64.29},
+       {score: "−110", contract: "3♣ C", door: "West", nz: "Jan Bart Jutte & Co Hilhorst", ow: "Evert van de Beek & Ge Boom", pct: 42.86},
+       {score: "−130", contract: "4♣ C", door: "West", nz: "Alex Druyff & Denise Druyff", ow: "Timo Voskuilen & Ben Schoonderbeek", pct: 21.43},
+       {score: "", contract: "4♣ C", door: "West", nz: "Jan Louwes & Anton van den Hout", ow: "Henk van Valkenhoef & Martin van Westerlaak", pct: 21.43},
+       {score: "−150", contract: "3♠ −3", door: "Zuid", nz: "Joop van Wijk & Koos Vijverberg", ow: "Johan Jansen & Gerdien van Sandijk", pct: 0}
      ],
-     uitleg:"Zuid heeft hier een krachtige zeskaart harten met de aas (A10876 4) én de azen schoppen en ruiten erbij — drie azen in één hand. Noord geeft met heer-boer-vijf drie kaarten nette steun: samen negen harten met aas, heer en boer. Dat is een vlotte manche: drie paren haalden 4♥ (twee precies voor 620, één met overslag voor 650, de topscore), al gingen twee paren er zelf één down (−100). Maar oost-west heeft op zijn beurt óók een negenkaart fit, in klaveren (heer-vrouw-negen-acht-vijf-twee bij oost, aas-tien-zes bij west) — en bij Jan Bart Jutte & Co Hilhorst liep de hand daardoor helemaal anders: oost-west kwam zelf aan het bod en maakte 3 Sans met twee overslagen, voor de slechtste score van het spel (−660). Precies een dubbelfit-spel: negen troeven bij noord-zuid plus negen bij oost-west is achttien, een mooi voorbeeld van de 'Law of total tricks' uit de Infotheek — met zo'n grote fit aan beide kanten van de tafel valt er voor iedereen wat te verdienen, en wie zijn eigen sterke hand niet laat horen loopt het risico dat de tegenpartij het zelf te gelde maakt."},
-    {nr:10, dealer:"Oost", vul:"Allen",
-     hands:{N:["643","96432","AH4","H5"], W:["H","85","V983","B96432"], E:["AB97","AHB107","52","AV"], S:["V10852","V","B1076","1087"]},
+     uitleg:"Een klassiek dubbelfit-spel: zuid en noord hebben samen acht schoppen (aas-vrouw-zes-vier-drie bij zuid, heer-boer-acht bij noord) en oost-west hebben op hun beurt acht klaveren (aas-heer-tien-acht-vijf-vier-twee bij west, een singleton bij oost). Wie zijn fit het hardst laat horen bepaalt vaak wie er wint: Else Brinkman & Reinie de Jong maakten 3♠ precies voor de topscore (+140), maar drie andere paren gingen in diezelfde schoppen één, twee of zelfs drie down. Oost-west deed het zelf ook prima: 3♣ en 4♣ werden allebei gewoon gemaakt. Maar daar zit de echte les: een paar dat in 3♠ al twee down staat (−100) had het waarschijnlijk beter kunnen vinden om juist door te zetten naar 4♠, ook al gaat dat zelf down — één down op het 4-niveau kost maar 50 punten, veel minder dan de 110 of 130 die je kwijt bent als je oost-west rustig in hun eigen klaverencontract laat zitten. Dat is precies de afweging uit de Infotheek-tips 'Law of total tricks' en 'Aanvallend of verdedigend?': bij twee duidelijke achtkaarts-fits loont het vaak om de tegenpartij niet gratis te laten spelen, en eerst te rekenen wat een sacrifice kost voordat je past."},
+    {nr:6, dealer:"Oost", vul:"Oost-West",
+     hands:{N:["973","V932","V10","10873"], W:["1084","B105","7","AHB942"], E:["AH65","A","AH86532","5"], S:["VB2","H8764","B94","V6"]},
      results:[
-       {score: "+300", contract: "4♥ −3", door: "Oost", nz: "John Dols & Marianne Saelmans", ow: "Evert van de Beek & Ge Boom", pct: 100},
-       {score: "+200", contract: "3SA −2", door: "West", nz: "Jan Louwes & Anton van den Hout", ow: "Jan Bart Jutte & Co Hilhorst", pct: 88.89},
-       {score: "+100", contract: "3SA −1", door: "West", nz: "Henk Rigter & Herman Schrijver", ow: "Timo Voskuilen & Ben Schoonderbeek", pct: 77.78},
-       {score: "−110", contract: "2♥ C", door: "Oost", nz: "Henk van Valkenhoef & Martin van Westerlaak", ow: "Henk van de Grootevheen & Willem van der Ben", pct: 66.67},
-       {score: "−140", contract: "3♥ C", door: "Oost", nz: "Else Brinkman & Reinie de Jong", ow: "Gerda Pool & Henk Pool", pct: 50},
-       {score: "", contract: "1♥ +2", door: "Oost", nz: "Alex Druyff & Denise Druyff", ow: "Harry Overmars & Marjon ten Hoor", pct: 50},
-       {score: "−170", contract: "1♥ +3", door: "Oost", nz: "Ad Immink & Marijke Schutijser", ow: "Albert Rigter & Thea van Beers", pct: 33.33},
-       {score: "−600", contract: "3SA C", door: "West", nz: "Joop van Wijk & Koos Vijverberg", ow: "Frans Tibbe & Simon van Valkenhoef", pct: 16.67},
-       {score: "", contract: "3SA C", door: "West", nz: "Bram Hurkmans & Renee Scholtemeijer", ow: "Annemarie van Empelen & Henk van Middelaar", pct: 16.67},
-       {score: "−630", contract: "3SA +1", door: "West", nz: "Johan Jansen & Gerdien van Sandijk", ow: "Petra Huigsloot & Joris Rademaker", pct: 0}
+       {score: "+300", contract: "6SA −3", door: "Oost", nz: "Annemarie van Empelen & Henk van Middelaar", ow: "Evert van de Beek & Ge Boom", pct: 100},
+       {score: "+100", contract: "6♦ −1", door: "West", nz: "Timo Voskuilen & Ben Schoonderbeek", ow: "Johan Jansen & Gerdien van Sandijk", pct: 85.71},
+       {score: "−150", contract: "1♦ +4", door: "Oost", nz: "Ad Immink & Albert Rigter", ow: "Renee Meering & Marjon ten Hoor", pct: 71.43},
+       {score: "−170", contract: "2♠ +2", door: "Oost", nz: "Alex Druyff & Denise Druyff", ow: "Bram Hurkmans & John Dols", pct: 50},
+       {score: "", contract: "3♦ +3", door: "Oost", nz: "Else Brinkman & Reinie de Jong", ow: "Jan Louwes & Anton van den Hout", pct: 50},
+       {score: "−620", contract: "5♣ +1", door: "Oost", nz: "Gerda Pool & Henk Pool", ow: "Frans Tibbe & Simon van Valkenhoef", pct: 21.43},
+       {score: "", contract: "5♦ +1", door: "Oost", nz: "Henk van de Grootevheen & Henk Rigter", ow: "Joop van Wijk & Koos Vijverberg", pct: 21.43},
+       {score: "−690", contract: "3SA +3", door: "Oost", nz: "Henk van Valkenhoef & Martin van Westerlaak", ow: "Jan Bart Jutte & Co Hilhorst", pct: 0}
      ],
-     uitleg:"Oost heeft hier een topklasse hand: negentien punten, met de aas en boer schoppen, een prachtige vijfkaart harten met aas, heer, boer en tien, en de aas-vrouw klaveren erbij. Zo'n hand is op zichzelf al bijna goed voor de manche, ook al heeft west maar zes punten. Toch bleven liefst vier van de tien paren steken in een schamele 1♥ (met twee of drie overslagen — een veel te lage score terwijl er een manche in zat) en haalden slechts twee paren de volle negen slagen in 3 Sans. Mooie les: bij zo'n krachtige hand met een goede lange kleur moet je als bieder blijven doorzetten richting de manche, ook als je partner weinig laat horen. Een check met de verliezersmethode uit de Infotheek-tip 'Verliezers tellen (LTC)' helpt hier goed: oost telt met deze hand nog maar een handvol verliezers, en dat alleen al rechtvaardigt een krachtige herbieding richting de manche — punten van west of niet."}
+     uitleg:"Oost heeft hier een enorme hand (achttien punten) met een zevenkaart ruiten (aas-heer-acht-zes-vijf-drie-twee) en vier schoppen met aas-heer, maar slechts één hart. West is juist heel anders gevormd: zes klaveren met aas-heer-boer en maar één ruiten. Samen hebben oost-west dus nauwelijks harten (vier, tegenover negen bij noord-zuid) — en dat werd het paar dat naar 6 Sans ging fataal: met een singleton hart aan weerszijden liep die kleur helemaal niet dicht en ging het groot slem in Sans Atout liefst drie down, de slechtste score op dit spel (−300 voor noord-zuid). Het paar dat wél de juiste kleur koos, ruiten, als troef kwam veel dichter in de buurt: 6♦ ging maar één down, want de vrouw-boer-tien-negen ruiten bij noord-zuid viel niet helemaal weg te spelen. Mooie les uit de Infotheek-tip 'Van puntenkul naar slagkracht': achttien punten en een lange kleur zijn mooi, maar de VORM van de hand — en vooral die van je partner — bepaalt of Sans Atout wel de juiste keuze is. Met twee korte kleuren die elkaar niet dekken, zoals hier de harten bij oost en west, is een troefcontract vaak veel veiliger dan no-trump, ook al oogt de telling identiek."}
   ]
 };
 function handHTML(label, h){
